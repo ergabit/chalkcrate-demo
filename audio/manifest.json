@@ -1,0 +1,30 @@
+{
+ "sfx": [
+  "step1",
+  "step2",
+  "step3",
+  "push1",
+  "push2",
+  "lock1",
+  "lock2",
+  "lock3",
+  "chime1",
+  "chime2",
+  "leave1",
+  "bump1",
+  "bump2",
+  "warn1",
+  "undo1",
+  "undo2",
+  "restart1",
+  "hint",
+  "win",
+  "star",
+  "coin1",
+  "tap1",
+  "tap2",
+  "open"
+ ],
+ "music": "music",
+ "music_s": 146.96
+}
